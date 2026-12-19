@@ -1,4 +1,7 @@
 # Little Lemon
+![Website Preview](./src/images/preview.png)
+
+## Live Preview
 
 A responsive website for **Little Lemon**, a family owned Mediterranean restaurant in Chicago. Built with React as the Meta Front-End Developer capstone project.
 
