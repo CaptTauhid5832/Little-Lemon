@@ -44,7 +44,6 @@ The app opens at [http://localhost:3000](http://localhost:3000).
 | `npm run build` | Builds the app for production in `build/`    |
 
 
-![Little Lemon](images/LittleLemon.jpg)
 
 ## License
 
