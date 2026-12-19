@@ -1,3 +1,18 @@
+# Little Lemon
+
+A responsive website for **Little Lemon**, a family owned Mediterranean restaurant in Chicago. Built with React as the Meta Front-End Developer capstone project.
+
+## Features
+
+- **Home page:** hero section, "Order for delivery" menu with Lunch, Mains, Desserts and A La Carte tabs, customer reviews and an About section.
+- **Reserve a Table:** date, time (available times change with the date), party size, name and phone/email, with validation on every field.
+- **Confirmation page:** booking summary after a reservation.
+- **Ratings:** customers can leave a 1–5 star rating and a review.
+- **Responsive and accessible:** mobile menu, semantic HTML, labels and ARIA attributes.
+
+## Wireframes
+
+![Wireframes](docs/wireframes/Little-Lemon-wireframes.png)
 
 Welcome to the Little Lemon Restaurant website repository. This project was created as a part of the Meta Frontend Developer course. It's built using React and offers a stylish interface for users who want to explore the restaurant's menu and make reservations.
 
